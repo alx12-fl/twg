@@ -1,0 +1,8 @@
+{
+  "gatewayAuth": { "enabled": true },
+  "userAgents": { "enabled": false, "allow": [] },
+  "ip": { "allowlistEnabled": false, "allow": [], "block": [] },
+  "rateLimit": { "enabled": true, "requests": 120, "windowSeconds": 60 },
+  "cors": { "enabled": false, "allowOrigins": [] },
+  "maxBodyBytes": 10485760
+}

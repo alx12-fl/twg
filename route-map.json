@@ -1,0 +1,7 @@
+{
+  "description": "Host selection is based on documented upstream API version prefixes. Paths after the prefix are forwarded unchanged.",
+  "routes": [
+    { "prefix": "/v1/", "originBinding": "TIDAL_V1_ORIGIN", "defaultOrigin": "https://api.tidal.com", "status": "host-mapped; individual endpoints require verification" },
+    { "prefix": "/v2/", "originBinding": "TIDAL_V2_ORIGIN", "defaultOrigin": "https://openapi.tidal.com", "status": "host-mapped; individual endpoints require verification" }
+  ]
+}

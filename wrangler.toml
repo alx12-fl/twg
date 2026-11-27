@@ -1,0 +1,28 @@
+name = "tidal-worker-gateway"
+main = "src-worker.js"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "TIDAL_KV"
+id = "REPLACE_WITH_TIDAL_KV_NAMESPACE_ID"
+preview_id = "REPLACE_WITH_TIDAL_KV_PREVIEW_ID"
+
+[[kv_namespaces]]
+binding = "CONFIG_KV"
+id = "REPLACE_WITH_CONFIG_KV_NAMESPACE_ID"
+preview_id = "REPLACE_WITH_CONFIG_KV_PREVIEW_ID"
+
+[[durable_objects.bindings]]
+name = "AUTH_COORDINATOR"
+class_name = "AuthCoordinator"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["AuthCoordinator"]
+
+[vars]
+# Set secrets with `wrangler secret put NAME`; never put OAuth secrets here.
+TIDAL_V1_ORIGIN = "https://api.tidal.com"
+TIDAL_V2_ORIGIN = "https://openapi.tidal.com"
+TIDAL_AUTH_ORIGIN = "https://auth.tidal.com"
